@@ -242,7 +242,7 @@ if predict_button:
 
             st.metric(
                 label="Estimated House Price",
-                value=f"₹{prediction:,.2f}"
+                value=f"${prediction:,.2f}"
             )
 
             st.info(
